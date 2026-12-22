@@ -27,6 +27,7 @@ Curated by Liquid Cybersecurity (https://liquidplatform.org). Reviewed monthly. 
 
 - [Supabase Row Level Security guide](https://supabase.com/docs/guides/database/postgres/row-level-security) - How to tie each row to the signed-in user.
 - [Supabase Security Advisor](https://supabase.com/docs/guides/database/database-advisors) - Built-in linter that flags tables without RLS and risky functions.
+- [PatchLabs RLS check](https://patchlabs.dev/tools) - Free, no-signup static check of Supabase row level security; the open-source CLI (Apache-2.0) also scans your repo for exposed keys and risky AI-written code.
 - [Firebase Security Rules](https://firebase.google.com/docs/rules) - The equivalent control for Firestore and Storage.
 
 ## Dependencies
