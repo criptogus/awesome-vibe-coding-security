@@ -21,6 +21,7 @@ Curated by Liquid Cybersecurity (https://liquidplatform.org). Reviewed monthly. 
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Finds API keys and tokens committed to a Git repository, including old commits.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Secret scanner that can check whether a found key is still valid.
 - [GitHub secret scanning and push protection](https://docs.github.com/en/code-security/secret-scanning) - Blocks known key formats before they reach the repository.
+- [Ordavra Lovable security check](https://ordavra.com/check) - Free check of a live Lovable app for exposed secret keys, public .env and .git files, and missing security headers.
 - Rule of thumb: anything with a `VITE_`, `NEXT_PUBLIC_` or `EXPO_PUBLIC_` prefix ships to every visitor. Only publishable keys belong there.
 
 ## Database access (Supabase and Firebase)
